@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_demo"
+  site-url: "https://jhstrong11.github.io/nbdev_demo"
+  description: "nbdev demo bruh"
+  repo-branch: main
+  repo-url: "https://github.com/jhstrong11/nbdev_demo"
